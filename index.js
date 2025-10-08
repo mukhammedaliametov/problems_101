@@ -52,5 +52,3 @@
 //     return {even, odd};
 // }
 // console.log(evenodd([1,2,3,4,5,6]));
-
-// Texnik intervyu: https://chatgpt.com/share/68e25caf-5a70-800c-ae74-68ccd0b923b2
